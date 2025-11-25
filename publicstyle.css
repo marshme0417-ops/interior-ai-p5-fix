@@ -1,0 +1,6 @@
+body { margin:0; background:#f0efeb; font-family:sans-serif; text-align:center; }
+#ui { padding:20px; background:rgba(255,255,255,0.9); position:absolute; width:100%; z-index:10; }
+h1 { margin:10px; font-size:22px; }
+button, input[type=file] { padding:15px; margin:10px; font-size:18px; border:none; border-radius:12px; background:#333; color:white; }
+button:disabled { background:#999; }
+#status { font-weight:bold; color:#555; }
